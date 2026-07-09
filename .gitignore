@@ -1,0 +1,6 @@
+models/
+captures/
+__pycache__/
+.venv/
+tmp_field.jpg
+*.onnx
